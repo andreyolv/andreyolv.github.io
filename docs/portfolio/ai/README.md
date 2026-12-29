@@ -6,6 +6,7 @@ kind: index
 
 Artificial intelligence engineering, local and self-hosted LLM inference, LLM-assisted development, and AI-native workflows. This area covers projects where AI is the product, the inference runtime, or the primary development tool.
 
+- [Centralized and Standardized Agent Skills with a Claude Code Plugin Marketplace](agent-skills-marketplace.md)
 - [AI-Native Development with OpenCode as an AI IDE](opencode-ai-ide.md)
 - [Self-Hosted LLM Inference on Kubernetes with llmkube and llama.cpp](llmkube.md)
 - [Local LLM Inference with llama.cpp on Constrained Hardware](local-llama-cpp.md)
