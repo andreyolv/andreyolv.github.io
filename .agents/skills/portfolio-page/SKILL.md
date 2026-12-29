@@ -52,9 +52,9 @@ The site does not discover pages by itself. Update all of them:
 
 | File | Change |
 |------|--------|
-| `docs/portfolio/<discipline>/README.md` | Link to the page |
+| `docs/portfolio/<discipline>/README.md` | Link to the page, when it has a project list (some are an RFC) |
 | `docs/portfolio/README.md` | Link under the discipline heading |
-| `docs/portfolio/categories.md` | Project count of the discipline |
+| `docs/portfolio/categories.md` | Count of Markdown files in the discipline folder, its `README.md` included |
 | `docs/portfolio/catalog.md` | A table row and the filter counts |
 
 `catalog.md` is committed already generated, so

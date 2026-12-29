@@ -233,6 +233,7 @@ For the documentation structure and writing conventions used in this repository,
 - [Kubernetes Service-to-Service Traffic Security and Control with Istio](network/istio.md)
 - [Load Balancer for On-Prem Kubernetes with MetalLB](network/metallb.md)
 - [Troubleshooting Network Issues in Kubernetes with Netshoot](network/netshoot.md)
+- [Private Access to Kubernetes Services with the Tailscale Operator](network/tailscale.md)
 - [Network Isolation and Traffic Control in Kubernetes with Network Policies](network/network-policies.md)
 - [Granular Access for Ingress Controller via Identity Provider Groups with Pomerium](network/pomerium.md)
 

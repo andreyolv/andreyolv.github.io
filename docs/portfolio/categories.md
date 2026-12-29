@@ -11,7 +11,7 @@ Use the [Projects by Status](catalog.md) page to filter across all disciplines a
 
 | Discipline | Projects | Link |
 | --- | ---: | --- |
-| AI | 5 | [AI](../ai/) |
+| AI | 6 | [AI](../ai/) |
 | Analytics Engineering | 6 | [Analytics Engineering](../analytics-engineering/) |
 | Cloud Engineering | 42 | [Cloud Engineering](../cloud-engineering/) |
 | Data Engineering | 27 | [Data Engineering](../data-engineering/) |
@@ -22,7 +22,7 @@ Use the [Projects by Status](catalog.md) page to filter across all disciplines a
 | FinOps | 22 | [FinOps](../finops/) |
 | Management | 8 | [Management](../management/) |
 | MLOps | 3 | [MLOps](../mlops/) |
-| Network | 12 | [Network](../network/) |
+| Network | 13 | [Network](../network/) |
 | Observability | 21 | [Observability](../observability/) |
 | Platform Engineering | 18 | [Platform Engineering](../platform-engineering/) |
 | Security | 26 | [Security](../security/) |
