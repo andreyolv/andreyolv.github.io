@@ -35,6 +35,7 @@ For the documentation structure and writing conventions used in this repository,
 ---
 
 ## AI
+- [Centralized and Standardized Agent Skills with a Claude Code Plugin Marketplace](ai/agent-skills-marketplace.md)
 - [AI-Native Development with OpenCode as an AI IDE](ai/opencode-ai-ide.md)
 - [Self-Hosted LLM Inference on Kubernetes with llmkube and llama.cpp](ai/llmkube.md)
 - [Local LLM Inference with llama.cpp on Constrained Hardware](ai/local-llama-cpp.md)
