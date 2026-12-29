@@ -11,7 +11,7 @@ Use the [Projects by Status](catalog.md) page to filter across all disciplines a
 
 | Discipline | Projects | Link |
 | --- | ---: | --- |
-| AI | 6 | [AI](../ai/) |
+| AI | 5 | [AI](../ai/) |
 | Analytics Engineering | 6 | [Analytics Engineering](../analytics-engineering/) |
 | Cloud Engineering | 42 | [Cloud Engineering](../cloud-engineering/) |
 | Data Engineering | 27 | [Data Engineering](../data-engineering/) |
