@@ -18,6 +18,7 @@ CI/CD, GitHub Actions automation, container builds, GitOps, and developer toolin
 - [Automated Release Versioning with GitHub Pull Requests](github-versioning.md)
 - [Multi-Architecture Container Builds with GitHub Actions on Self-Hosted Runners](multi-arch-builds.md)
 - [Pull Request Template Standardization](pullrequest-template.md)
+- [Pull Request Guardrails for Terraform and Kubernetes Changes with GitHub Actions](iac-pr-guardrails.md)
 - [Automated Pod Rollouts Triggered by ConfigMap and Secret Changes](reloader/1-resume.md)
 - [GitHub Repository Templating for Automated Project Setup](repositories-templates.md)
 - [Self-Hosted GitHub Actions on Kubernetes for Secure CI/CD](self-hosted-actions/)

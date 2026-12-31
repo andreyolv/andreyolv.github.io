@@ -183,6 +183,7 @@ For the documentation structure and writing conventions used in this repository,
 - [Standardized Technical Documentation Git-Integrated with MkDocs](devops/mkdocs.md)
 - [Multi-Architecture Container Builds with GitHub Actions on Self-Hosted Runners](devops/multi-arch-builds.md)
 - [Pull Request Template Standardization](devops/pullrequest-template.md)
+- [Pull Request Guardrails for Terraform and Kubernetes Changes with GitHub Actions](devops/iac-pr-guardrails.md)
 - [Automated Pod Rollouts Triggered by ConfigMap and Secret Changes](devops/reloader/1-resume.md)
 - [GitHub Repository Templating for Automated Project Setup](devops/repositories-templates.md)
 - [Self-Hosted GitHub Actions on Kubernetes for Secure CI/CD](devops/self-hosted-actions/)

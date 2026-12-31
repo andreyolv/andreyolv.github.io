@@ -18,7 +18,7 @@ Use the [Projects by Status](catalog.md) page to filter across all disciplines a
 | Data Governance | 21 | [Data Governance](../data-governance/) |
 | Data Streaming | 12 | [Data Streaming](../data-streaming/) |
 | Databases | 12 | [Databases](../databases/) |
-| DevOps | 85 | [DevOps](../devops/) |
+| DevOps | 86 | [DevOps](../devops/) |
 | FinOps | 22 | [FinOps](../finops/) |
 | Management | 8 | [Management](../management/) |
 | MLOps | 3 | [MLOps](../mlops/) |
